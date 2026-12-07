@@ -1,0 +1,72 @@
+/* style.css - root pages (index, login, register) */
+/* Colors in this file: #1f3864 (dark blue) and #ffffff (white). No other colors. */
+
+body {
+  margin: 0;
+}
+
+header {
+  background-color: #1f3864;
+  color: #ffffff;
+  padding: 15px 30px;
+}
+
+header h1 {
+  margin: 0;
+}
+
+header p {
+  margin: 4px 0 0 0;
+}
+
+nav {
+  background-color: #1f3864;
+  color: #ffffff;
+  padding: 10px 30px;
+}
+
+nav p {
+  margin: 0;
+}
+
+nav a {
+  color: #ffffff;
+}
+
+main {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+h2, h3, h4, a {
+  color: #1f3864;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 10px 0 20px 0;
+}
+
+th, td {
+  border: 1px solid #1f3864;
+  padding: 8px;
+}
+
+th {
+  background-color: #1f3864;
+  color: #ffffff;
+}
+
+button {
+  background-color: #1f3864;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+}
