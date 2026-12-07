@@ -1,0 +1,286 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+
+header {
+    background-color: #1d4ed8;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+header p {
+    margin: 6px 0 0;
+    color: #dbeafe;
+}
+
+
+nav {
+    background-color: #ffffff;
+    padding: 14px 20px;
+    text-align: center;
+    border-bottom: 1px solid #dbe3ee;
+}
+
+nav p {
+    margin: 0;
+}
+
+nav a {
+    color: #1d4ed8;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 8px;
+}
+
+nav a:hover {
+    color: #1e40af;
+    text-decoration: underline;
+}
+
+nav strong {
+    color: #0f172a;
+}
+
+
+main {
+    max-width: 850px;
+    width: calc(100% - 32px);
+    margin: 30px auto;
+    padding: 28px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.08);
+}
+
+main h2 {
+    margin-top: 0;
+    margin-bottom: 24px;
+    color: #1d4ed8;
+    text-align: center;
+    font-size: 26px;
+}
+
+
+form section {
+    margin: 20px 0;
+}
+
+form h3 {
+    color: #1e40af;
+    font-size: 19px;
+    margin-bottom: 15px;
+    padding-bottom: 7px;
+    border-bottom: 2px solid #dbeafe;
+}
+
+form p {
+    margin: 14px 0;
+}
+
+label {
+    font-weight: bold;
+    color: #334155;
+}
+
+
+input[type="text"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 11px 12px;
+    margin-top: 6px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #1e293b;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+textarea {
+    resize: vertical;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    text-align: left;
+}
+
+caption {
+    padding: 10px;
+    color: #475569;
+    font-weight: bold;
+    caption-side: top;
+}
+
+th {
+    background-color: #1d4ed8;
+    color: #ffffff;
+    padding: 12px;
+}
+
+td {
+    padding: 11px;
+    border: 1px solid #dbe3ee;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+tbody tr:hover {
+    background-color: #e0ecff;
+}
+
+td input[type="number"] {
+    max-width: 110px;
+    margin: 0;
+}
+
+
+form small {
+    color: #475569;
+}
+
+
+input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #2563eb;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+input[type="checkbox"] + label {
+    cursor: pointer;
+}
+
+
+button {
+    padding: 11px 20px;
+    margin: 8px 6px 8px 0;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button[type="submit"] {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+button[type="submit"]:hover {
+    background-color: #1e40af;
+}
+
+button[type="reset"] {
+    background-color: #64748b;
+    color: #ffffff;
+}
+
+button[type="reset"]:hover {
+    background-color: #475569;
+}
+
+form > a {
+    display: inline-block;
+    padding: 10px 18px;
+    margin: 8px 0;
+    color: #dc2626;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid #dc2626;
+    border-radius: 6px;
+}
+
+form > a:hover {
+    background-color: #fee2e2;
+}
+
+
+footer {
+    background-color: #0f172a;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 15px;
+    margin-top: 35px;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav {
+        padding: 12px 8px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    main {
+        width: calc(100% - 20px);
+        padding: 16px;
+        margin: 15px auto;
+    }
+
+    main h2 {
+        font-size: 22px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 8px 5px;
+    }
+
+    td input[type="number"] {
+        width: 65px;
+    }
+
+    button {
+        margin-bottom: 8px;
+    }
+}
