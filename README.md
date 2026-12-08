@@ -4,6 +4,10 @@ Laundry Hub is a laundry management and delivery system. Customers order from a 
 
 This is the HTML phase of the project. It uses HTML and a simple CSS file for the layout. There is no JavaScript and no backend, so every page shows fixed sample data.
 
+## Live preview
+
+You can view the project online here: https://laundry-managment-system-6q1d.onrender.com/
+
 ## Roles
 
 | Role | Main tasks |
