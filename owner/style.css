@@ -1,12 +1,10 @@
-/* style.css - owner pages */
-/* Colors in this file: #1f3864 (dark blue) and #ffffff (white). No other colors. */
 
 body {
   margin: 0;
 }
 
 header {
-  background-color: #1f3864;
+  background-color: #4a148c;
   color: #ffffff;
   padding: 15px 30px;
 }
@@ -20,7 +18,7 @@ header p {
 }
 
 nav {
-  background-color: #1f3864;
+  background-color: #4a148c;
   color: #ffffff;
   padding: 10px 30px;
 }
@@ -40,7 +38,11 @@ main {
 }
 
 h2, h3, h4, a {
-  color: #1f3864;
+  color: #4a148c;
+}
+
+h2 {
+  border-bottom: 2px solid #4a148c;
 }
 
 table {
@@ -50,17 +52,17 @@ table {
 }
 
 th, td {
-  border: 1px solid #1f3864;
+  border: 1px solid #4a148c;
   padding: 8px;
 }
 
 th {
-  background-color: #1f3864;
+  background-color: #4a148c;
   color: #ffffff;
 }
 
 button {
-  background-color: #1f3864;
+  background-color: #4a148c;
   color: #ffffff;
   border: none;
   padding: 8px 16px;
