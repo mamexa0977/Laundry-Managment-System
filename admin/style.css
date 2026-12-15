@@ -1,12 +1,12 @@
-/* style.css - admin pages */
-/* Colors in this file: #1f3864 (dark blue) and #ffffff (white). No other colors. */
+/* style.css - admin theme */
+/* Colors in this file: #212121 (charcoal) and #ffffff (white). No other colors. */
 
 body {
   margin: 0;
 }
 
 header {
-  background-color: #1f3864;
+  background-color: #212121;
   color: #ffffff;
   padding: 15px 30px;
 }
@@ -20,7 +20,7 @@ header p {
 }
 
 nav {
-  background-color: #1f3864;
+  background-color: #212121;
   color: #ffffff;
   padding: 10px 30px;
 }
@@ -40,7 +40,11 @@ main {
 }
 
 h2, h3, h4, a {
-  color: #1f3864;
+  color: #212121;
+}
+
+h2 {
+  text-transform: uppercase;
 }
 
 table {
@@ -50,17 +54,17 @@ table {
 }
 
 th, td {
-  border: 1px solid #1f3864;
+  border: 1px solid #212121;
   padding: 8px;
 }
 
 th {
-  background-color: #1f3864;
+  background-color: #212121;
   color: #ffffff;
 }
 
 button {
-  background-color: #1f3864;
+  background-color: #212121;
   color: #ffffff;
   border: none;
   padding: 8px 16px;
