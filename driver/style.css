@@ -1,9 +1,11 @@
 /* style.css - driver theme */
-/* Colors in this file: #bf360c (burnt orange) and #ffffff (white). No other colors. */
+/* Colors in this file: #bf360c (burnt orange), #3e2723 (dark brown), #fff3e0 (light peach), #ffffff (white). No other colors. */
 
 body {
   margin: 0;
   font-size: 18px;
+  background-color: #fff3e0;
+  color: #3e2723;
 }
 
 header {
@@ -21,7 +23,7 @@ header p {
 }
 
 nav {
-  background-color: #bf360c;
+  background-color: #3e2723;
   color: #ffffff;
   padding: 10px 30px;
 }
@@ -58,6 +60,10 @@ th, td {
 th {
   background-color: #bf360c;
   color: #ffffff;
+}
+
+td {
+  background-color: #ffffff;
 }
 
 button {
