@@ -16,78 +16,42 @@
   <nav>
     <p><a href="index.html">Home</a> | <strong>Login</strong> | <a href="register-customer.html">Register as customer</a> | <a href="register-laundry.html">Register your laundry</a> | <a href="register-driver.html">Register as driver</a></p>
   </nav>
-  <hr>
 
   <main>
+<section class="login">
 <h2>Login</h2>
-<p>Choose your role and enter your username and password.</p>
-<p><small>This is the HTML phase: type any username and password. The form simply opens the dashboard of that role.</small></p>
-<section>
-<h3>Customer login</h3>
-<form action="customer/laundries.html" method="get">
-<p><label for="customer_username">Username</label><br>
-<input type="text" id="customer_username" name="customer_username" required></p>
-<p><label for="customer_password">Password</label><br>
-<input type="password" id="customer_password" name="customer_password" required></p>
-<p></p>
-<button type="submit">Login as customer</button>
+<form id="login_form">
+<p><label for="username">Username</label><br>
+<input type="text" id="username" name="username" required></p>
+<p><label for="password">Password</label><br>
+<input type="password" id="password" name="password" required></p>
+<p id="login_error" role="alert" hidden>Wrong username or password.</p>
+<button type="submit">Login</button>
 </form>
+<p>No account yet? <a href="register-customer.html">Register as customer</a>, <a href="register-laundry.html">register your laundry</a> or <a href="register-driver.html">register as a driver</a>.</p>
 </section>
-<hr>
-<section>
-<h3>Shopkeeper login</h3>
-<form action="shop/dashboard.html" method="get">
-<p><label for="shop_username">Username</label><br>
-<input type="text" id="shop_username" name="shop_username" required></p>
-<p><label for="shop_password">Password</label><br>
-<input type="password" id="shop_password" name="shop_password" required></p>
-<p></p>
-<button type="submit">Login as shopkeeper</button>
-</form>
+<section class="login">
+<h3>Demo accounts</h3>
+<table>
+<thead>
+<tr><th scope="col">Role</th><th scope="col">Username</th><th scope="col">Password</th></tr>
+</thead>
+<tbody>
+<tr><td>Customer</td><td>abebe</td><td>1234</td></tr>
+<tr><td>Shopkeeper</td><td>hirut</td><td>1234</td></tr>
+<tr><td>Driver</td><td>mulugeta</td><td>1234</td></tr>
+<tr><td>Owner</td><td>bereket</td><td>1234</td></tr>
+<tr><td>Admin</td><td>admin</td><td>admin123</td></tr>
+</tbody>
+</table>
 </section>
-<hr>
-<section>
-<h3>Driver login</h3>
-<form action="driver/dashboard.html" method="get">
-<p><label for="driver_username">Username</label><br>
-<input type="text" id="driver_username" name="driver_username" required></p>
-<p><label for="driver_password">Password</label><br>
-<input type="password" id="driver_password" name="driver_password" required></p>
-<p></p>
-<button type="submit">Login as driver</button>
-</form>
-</section>
-<hr>
-<section>
-<h3>Owner / manager login</h3>
-<form action="owner/dashboard.html" method="get">
-<p><label for="owner_username">Username</label><br>
-<input type="text" id="owner_username" name="owner_username" required></p>
-<p><label for="owner_password">Password</label><br>
-<input type="password" id="owner_password" name="owner_password" required></p>
-<p></p>
-<button type="submit">Login as owner</button>
-</form>
-</section>
-<hr>
-<section>
-<h3>Admin login</h3>
-<form action="admin/dashboard.html" method="get">
-<p><label for="admin_username">Username</label><br>
-<input type="text" id="admin_username" name="admin_username" required></p>
-<p><label for="admin_password">Password</label><br>
-<input type="password" id="admin_password" name="admin_password" required></p>
-<p></p>
-<button type="submit">Login as admin</button>
-</form>
-</section>
-<hr>
-<p>No account yet? <a href="register-customer.html">Register as customer</a> or <a href="register-laundry.html">register your laundry</a>, or <a href="register-driver.html">register as a driver</a>.</p>
   </main>
 
   <footer>
-    <p>Laundry Hub - HTML project</p>
+    <p>Laundry Hub</p>
   </footer>
+
+  <script src="script.js"></script>
 
 </body>
 </html>
