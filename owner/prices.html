@@ -17,13 +17,12 @@
   <nav>
     <p><a href="../owner/dashboard.html">Dashboard</a> | <a href="../owner/order-requests.html">Order requests</a> | <a href="../owner/deliveries.html">Deliveries</a> | <strong>Prices</strong> | <a href="../owner/staff.html">Staff</a> | <a href="../owner/laundry-profile.html">Laundry profile</a> | <a href="../owner/reports.html">Reports</a> | <a href="../login.html">Logout</a></p>
   </nav>
-  <hr>
 
   <main>
 <h2>Manage prices</h2>
 <section>
 <h3>Service price list</h3>
-<table border="1" cellpadding="6" cellspacing="0">
+<table>
 <thead>
 <tr><th scope="col">Service</th><th scope="col">Price (ETB)</th><th scope="col">State</th><th scope="col">Actions</th></tr>
 </thead>
@@ -38,7 +37,6 @@
 </table>
 <p><small>An inactive service (Towel) stays in the list, but it cannot be chosen for new orders.</small></p>
 </section>
-<hr>
 <section>
 <h3 id="service-form">Add or edit a service</h3>
 <form action="../owner/prices.html" method="get">
@@ -56,7 +54,6 @@
 <button type="reset">Clear form</button>
 </form>
 </section>
-<hr>
 <section>
 <h3>Pickup and delivery fees</h3>
 <form action="../owner/prices.html" method="get">
@@ -68,12 +65,14 @@
 <button type="submit">Save fees</button>
 </form>
 </section>
-<hr>
   </main>
 
   <footer>
-    <p>Laundry Hub - HTML project</p>
+    <p>Laundry Hub</p>
   </footer>
+
+  <script src="../script.js"></script>
+  <script src="script.js"></script>
 
 </body>
 </html>

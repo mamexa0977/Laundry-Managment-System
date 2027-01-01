@@ -17,14 +17,13 @@
   <nav>
     <p><a href="../owner/dashboard.html">Dashboard</a> | <strong>Order requests</strong> | <a href="../owner/deliveries.html">Deliveries</a> | <a href="../owner/prices.html">Prices</a> | <a href="../owner/staff.html">Staff</a> | <a href="../owner/laundry-profile.html">Laundry profile</a> | <a href="../owner/reports.html">Reports</a> | <a href="../login.html">Logout</a></p>
   </nav>
-  <hr>
 
   <main>
 <h2>Order requests from customers</h2>
 <p>New online orders wait here until you accept or reject them.</p>
 <section>
 <h3>Waiting for your answer</h3>
-<table border="1" cellpadding="6" cellspacing="0">
+<table>
 <caption>2 orders waiting</caption>
 <thead>
 <tr><th scope="col">Order</th><th scope="col">Customer</th><th scope="col">Clothes</th><th scope="col">Pickup</th><th scope="col">Delivery back</th><th scope="col">Total</th><th scope="col">Action</th></tr>
@@ -36,7 +35,6 @@
 </table>
 <p><small>Accepting an order with pickup posts a pickup job to the driver job board. Rejecting an order tells the customer it was rejected.</small></p>
 </section>
-<hr>
 <section>
 <h3>Reject reason (when you reject)</h3>
 <form action="../owner/order-requests.html" method="get">
@@ -52,12 +50,14 @@
 <button type="submit">Reject order</button>
 </form>
 </section>
-<hr>
   </main>
 
   <footer>
-    <p>Laundry Hub - HTML project</p>
+    <p>Laundry Hub</p>
   </footer>
+
+  <script src="../script.js"></script>
+  <script src="script.js"></script>
 
 </body>
 </html>
